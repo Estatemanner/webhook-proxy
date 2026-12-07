@@ -8,6 +8,7 @@ const SUPPORTED_REPOSITORIES = [
   "estatemanner/est-landing",
   "estatemanner/est-mdp-collector",
   "estatemanner/est-mdp-collector-fe",
+  "estatemanner/duet-agent",
 ];
 
 /**
